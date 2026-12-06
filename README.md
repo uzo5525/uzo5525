@@ -20,4 +20,4 @@
 
 Python · TypeScript · JavaScript · C++ · Java · Kotlin · React · React Native(Expo) · Node.js · Flutter · Firebase · Supabase · PyTorch · YOLO · OpenAI API · Claude Code · Codex
 
-📫 y55j2w5n@gmail.com · uzo5525@yonsei.ac.kr
+🌐 https://uzo5525.github.io · 📫 y55j2w5n@gmail.com · uzo5525@yonsei.ac.kr
